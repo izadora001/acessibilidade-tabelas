@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>Tabelas com Scope</h1>
+    <table>
+        <tr>
+            <th rowspan="2" colspan="2">table de vendas</th>
+            <th colspan="3" scope="colgroup">quantidade vendida</th>
+        </tr>
+        <tr>
+            <th scope="col">Francisco Beltrão</th>
+            <th scope="col">Dois Vizinhos</th>
+            <th scope="col">Pato Branco</th>
+        </tr>
+        <tr>
+            <th rowspan="3" scope="rowgroup">produtos</th>
+            <th scope="row"></th>teclados</th>
+            <td>81</td>
+            <td>72</td>
+            <td>49</td>
+        </tr>
+        <tr>
+             <th scope="row">Mouses</th>
+             <td>93</td>
+             <td>14</td>
+             <td>59</td>
+        </tr>
+        <tr>
+            <th scope="row">MousePad</th>
+            <td>13</td>
+            <td>49</td>
+            <td>95</td>
+        </tr>
+    </table>
+
+    <br><br><h1>Tabela com Id e Headers</h1><br>
+            <table>
+         <tr>
+            <th rowspan="2" colspan="2">table de vendas</th>
+            <th colspan="3">quantidade vendida</th>
+        </tr>
+        <tr>
+            <th>Francisco Beltrão</th>
+            <th>Dois Vizinhos</th>
+            <th>Pato Branco</th>
+        </tr>
+        <tr>
+            <th rowspan="3">produtos</th>
+            <th>teclados</th>
+            <td>81</td>
+            <td>72</td>
+            <td>49</td>
+        </tr>
+        <tr>
+             <th>Mouses</th>
+             <td>93</td>
+             <td>14</td>
+             <td>59</td>
+        </tr>
+        <tr>
+            <th>MousePad</th>
+            <td>13</td>
+            <td>49</td>
+            <td>95</td>
+        </tr>
+    </table>
+    </center>
+</body>
+</html>
